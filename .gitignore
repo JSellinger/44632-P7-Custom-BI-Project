@@ -56,7 +56,7 @@ cover/
 *.pot
 
 # Django stuff:
-*.log
+#*.log "Commenting out so it utilizes the utils_logger"
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
